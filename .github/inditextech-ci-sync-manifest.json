@@ -14,7 +14,7 @@
   "creation_year": 2026,
   "integrity": {
     "algorithm": "hmac-sha256",
-    "signature": "a8fa7aa0c24ae030fad3ee1a44403a5fd72fcf9dcb144fae2ad6b3535407a27a"
+    "signature": "0d0ae791c40cf78f9650ae2b60032670edfbcb7b41199b1f57c43355c9b66a58"
   },
   "managed_by": "InditexTech CI governance",
   "managed_paths": {
@@ -30,6 +30,10 @@
     ".github/workflows/code-gomod_go-sonarcloud-analysis.yml": "0bc1db59b2f59857d637ee3e2695be4ea480c9ded463227f64032b3725e0f27b",
     ".github/workflows/code-release_preview.yml": "c39e805b12fea1a3f532d453d38e0f87bdd9d8c3e486a3fbb55964ab2e1745bf",
     ".github/workflows/codeql.yml": "c939b9dea312d987ecc8df2b32c257fb7512b5ca5576c9a73dd0b21fcc770b33",
+    ".github/workflows/malware-pr-review.lock.yml": "ee27348b55b852e72c2dca57b237a476fc2c6daebd5e44f58849985a57aecfd0",
+    ".github/workflows/malware-pr-review.lock.yml.license": "a35d027a7fd21fb65feaf1d450b2652177bef15b5a92457630897e7b3551962c",
+    ".github/workflows/malware-pr-review.md": "e82e3fc8c91ba985c3ad14bb01ed2ef488bdb4d7eb840984484c43ff52e5b3c1",
+    ".github/workflows/malware-pr-review.md.license": "a35d027a7fd21fb65feaf1d450b2652177bef15b5a92457630897e7b3551962c",
     ".github/workflows/pr-verify.yml": "5628d1d93c09cb761602fcfc3857c325e2dc542cadc159a1edad58d1818d0de0",
     ".github/workflows/push-verify.yml": "643f6905fa30284af4a2eabac752293b2e785a5e82449bb6d97950624386829c",
     ".github/workflows/scorecard-analysis.yml": "b45c2a0f87801796cefb4363d9f1414891b0734bc07de3f50d4a880e22faea10",
@@ -48,7 +52,7 @@
   },
   "schema_version": 2,
   "source_digests": {
-    "base": "b5d5302dc47b88e363dd1b3adb1c043f85923a8480b8ce057928657fe049872c",
+    "base": "5096c521da2a480f798ef2c8f9a398b7b413aae98c598893ab4d06474ea50e9e",
     "go": "d05de8a03b6232badbe127187cc6a5bdeafd47fa3a5a2345426aa7a578ce4c90"
   }
 }
